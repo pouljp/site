@@ -16,3 +16,9 @@ servicos/*/.env
 public/uploads/
 .next-*
 servicos/voz/.vozes
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
